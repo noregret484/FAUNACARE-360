@@ -1,0 +1,25 @@
+target/
+*.class
+.vscode/
+.idea/
+*.iml
+.env
+*.log
+__pycache__/
+~$*
+
+# Build artifacts & local report-generation clutter
+dependency-reduced-pom.xml
+build_log.txt
+*.docx
+docx_*_staging/
+page_map_*.json
+extracted_image*.png
+template_image*.png
+build_*_report.js
+document_content*.js
+generate_docx.js
+inspect_node96.js
+convert_pdf.py
+generate_*.ps1
+fix_diagrams.ps1
